@@ -1,0 +1,1 @@
+# AI Labor Practices Investigation\n\nAI Labor Practices Investigation - Evidence-based systemic critique.\n\nKeywords: ai, labor, ethics\n\nView full investigation: https://ai-labor-truth.manus.space
